@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "3.3.2"
+  version: "3.3.3"
 
 package:
   name: erddapy
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/e/erddapy/erddapy-${{ version }}.tar.gz
-  sha256: 1e8fcc240bbdf9488b0e17e39d723016e1f4ba88e174bf81fcf9df13e51b5797
+  sha256: b9227031aeb59f334d78cd7320901e8eaf172b67e9e21a27185ec3ef22c5f6b8
 
 build:
   number: 0
